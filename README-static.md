@@ -1,5 +1,7 @@
 <div align="center">
 
+[![Open interactive portfolio](https://img.shields.io/badge/OPEN_INTERACTIVE_PORTFOLIO-d0ef8b?style=for-the-badge)](https://dasarisreenivas.github.io/dasarisreenivas/)
+
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile-hero-static.png" />
   <img src="assets/profile-hero-static.png" width="960" alt="Sreenivasulu Dasari — Building things that think. React interfaces, Java backends, and multimodal AI, with an animated network of orbiting nodes." />
