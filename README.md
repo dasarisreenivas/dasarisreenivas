@@ -1,60 +1,32 @@
 <div align="center">
 
-[![Open interactive portfolio](https://img.shields.io/badge/OPEN_INTERACTIVE_PORTFOLIO-d0ef8b?style=for-the-badge)](https://dasarisreenivas.github.io/dasarisreenivas/)
-
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile-hero-static.png" />
-  <img src="assets/profile-hero.gif" width="960" alt="Sreenivasulu Dasari — Building things that think. React interfaces, Java backends, and multimodal AI, with an animated network of orbiting nodes." />
+<source media="(prefers-reduced-motion: reduce)" srcset="assets/profile-hero-static.png">
+<img width="960" src="assets/profile-hero.gif" alt="Sreenivasulu Dasari. Building things that think.">
 </picture>
 
-[View without animations](README-static.md)
+**Full-stack developer ? AI and machine learning**
 
-<sub>FULL-STACK DEVELOPMENT · AI & MACHINE LEARNING</sub>
+[![Open interactive portfolio](https://img.shields.io/badge/OPEN_INTERACTIVE_PORTFOLIO-d0ef8b?style=for-the-badge)](https://dasarisreenivas.github.io/dasarisreenivas/)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-bba4ef?style=for-the-badge)](https://www.linkedin.com/in/dasari-sreenivasulu-804848253/)
+[![Email](https://img.shields.io/badge/EMAIL-343239?style=for-the-badge)](mailto:sreenivasulu.dasari.911@gmail.com)
 
-# Hi, I'm Sreenivasulu Dasari.
-
-### Thoughtful interfaces. Connected systems. Curious experiments.
-
-I build across **React interfaces**, **Java backends**, and **multimodal AI**.
-
-<a href="https://www.linkedin.com/in/dasari-sreenivasulu-804848253/"><img src="https://img.shields.io/badge/LET'S_CONNECT-bba4ef?style=for-the-badge" alt="Connect on LinkedIn" /></a>
-<a href="mailto:sreenivasulu.dasari.911@gmail.com"><img src="https://img.shields.io/badge/SAY_HELLO-d0ef8b?style=for-the-badge" alt="Send me an email" /></a>
-<a href="https://github.com/dasarisreenivas?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE_MY_CODE-18191b?style=for-the-badge&logo=github&logoColor=white" alt="Explore my repositories" /></a>
-
-**[Selected work](#selected-work)** · **[My toolkit](#my-toolkit)** · **[Beyond the code](#beyond-the-code)** · **[Let's connect](#lets-connect)**
+[Projects](#featured-projects) ? [Toolkit](#toolkit) ? [About](#about) ? [Static view](README-static.md)
 
 </div>
 
----
-
-## A little about me
-
-I'm interested in the whole journey: the interface someone touches, the services behind it, and the data that makes it useful. My work spans food delivery, collaborative learning, and AI research.
-
-🎓 **B.Tech in Artificial Intelligence & Machine Learning** · Mohan Babu University  
-📚 **2022–2026** · **9.35 CGPA**  
-🛠️ **Core focus:** Java, Spring Boot, React, MySQL, and Python
-
-## Selected work
+## Featured projects
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/connected-systems-static.png" />
-  <img src="assets/connected-systems.gif" width="960" alt="Animated flow from React interfaces through Java and Spring services to MySQL data and Python AI." />
+<source media="(prefers-reduced-motion: reduce)" srcset="assets/connected-systems-static.png">
+<img width="960" src="assets/connected-systems.gif" alt="React interfaces, Java services, MySQL data, and Python AI">
 </picture>
 
-<table>
-<tr>
-<td>
+### ZingBite ? Real-time food delivery
 
-### 01 / ZingBite
+Track riders live and build group orders with friends.
 
-**A better way to order together.**
-
-A full-stack food delivery platform with live rider tracking, collaborative group orders, and a Java-powered backend.
-
-<img src="https://img.shields.io/badge/React_19-d0ef8b?style=flat-square&logo=react&logoColor=101112" alt="React 19" /> <img src="https://img.shields.io/badge/Spring_Boot-d0ef8b?style=flat-square&logo=springboot&logoColor=101112" alt="Spring Boot" /> <img src="https://img.shields.io/badge/MySQL-d0ef8b?style=flat-square&logo=mysql&logoColor=101112" alt="MySQL" />
-
-**[Explore ZingBite →](https://github.com/dasarisreenivas/ZingBite)**
+`React` ? `Spring Boot` ? `MySQL` ? `WebSockets` ? **[View repository](https://github.com/dasarisreenivas/ZingBite)**
 
 <details>
 <summary><b>Open the engineering notes</b></summary>
@@ -66,20 +38,11 @@ A full-stack food delivery platform with live rider tracking, collaborative grou
 
 </details>
 
-</td>
-</tr>
-<tr>
-<td>
+### Campus Bridge ? Collaborative learning
 
-### 02 / Campus Bridge
+Coursework, AI coding assistance, and shared code rooms in one platform.
 
-**Learning, with fewer boundaries.**
-
-An academic LMS and coding practice platform that connects coursework, AI-assisted development, and collaborative learning.
-
-<img src="https://img.shields.io/badge/LMS-bba4ef?style=flat-square" alt="Learning management system" /> <img src="https://img.shields.io/badge/GPT_%2F_Gemini_APIs-bba4ef?style=flat-square" alt="GPT and Gemini APIs" /> <img src="https://img.shields.io/badge/Live_Code_Rooms-bba4ef?style=flat-square" alt="Live code rooms" />
-
-**[Explore Campus Bridge →](https://github.com/dasarisreenivas/Campus-Bridge-Integrated-Academic-LMS-Coding-Skill-Development-Platform)**
+`LMS` ? `GPT and Gemini APIs` ? `Live code rooms` ? **[View repository](https://github.com/dasarisreenivas/Campus-Bridge-Integrated-Academic-LMS-Coding-Skill-Development-Platform)**
 
 <details>
 <summary><b>Explore what connects the platform</b></summary>
@@ -91,20 +54,11 @@ An academic LMS and coding practice platform that connects coursework, AI-assist
 
 </details>
 
-</td>
-</tr>
-<tr>
-<td>
+### Multimodal AI ? Research
 
-### 03 / Reading between the signals
+An academic project exploring how text, images, and video can be combined to study depressive patterns.
 
-**Multimodal Depression Detection using Transformers.**
-
-An academic research project exploring linguistic, visual, and behavioral features across text, images, and video.
-
-<img src="https://img.shields.io/badge/DeBERTa-d0ef8b?style=flat-square" alt="DeBERTa" /> <img src="https://img.shields.io/badge/VGG16-d0ef8b?style=flat-square" alt="VGG16" /> <img src="https://img.shields.io/badge/SVM_Fusion-d0ef8b?style=flat-square" alt="SVM fusion" />
-
-**[Explore the research →](https://github.com/dasarisreenivas/Depression-Detection-From-Facebook-Posts-Using-Emotions-and-Psychological-Cues)**
+`DeBERTa` ? `VGG16` ? `SVM fusion` ? **[View repository](https://github.com/dasarisreenivas/Depression-Detection-From-Facebook-Posts-Using-Emotions-and-Psychological-Cues)**
 
 <details>
 <summary><b>Look inside the research</b></summary>
@@ -116,74 +70,21 @@ An academic research project exploring linguistic, visual, and behavioral featur
 
 </details>
 
-</td>
-</tr>
-</table>
-
-## My toolkit
+## Toolkit
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/toolkit-static.png" />
-  <img src="assets/toolkit.gif" width="960" alt="Scrolling toolkit: Java, React, Spring Boot, Python, MySQL, and Git." />
+<source media="(prefers-reduced-motion: reduce)" srcset="assets/toolkit-static.png">
+<img width="960" src="assets/toolkit.gif" alt="Java, React, Spring Boot, Python, MySQL, and Git">
 </picture>
 
-**Languages & foundations**
+| Frontend | Backend and data | AI and tooling |
+| :--- | :--- | :--- |
+| React, HTML, CSS | Java, Spring Boot, Hibernate, MySQL, REST APIs, WebSockets | Python, Codex, Ollama, Git, Google Colab |
 
-![Java](https://img.shields.io/badge/Java-d0ef8b?style=for-the-badge)
-![Python](https://img.shields.io/badge/Python-d0ef8b?style=for-the-badge&logo=python&logoColor=101112)
-![SQL](https://img.shields.io/badge/SQL-d0ef8b?style=for-the-badge)
-![HTML](https://img.shields.io/badge/HTML-d0ef8b?style=for-the-badge&logo=html5&logoColor=101112)
-![CSS](https://img.shields.io/badge/CSS-d0ef8b?style=for-the-badge)
+## About
 
-**Interfaces, services & data**
+I build web apps with React and Java and explore how AI can make sense of different kinds of data.
 
-![React](https://img.shields.io/badge/React-bba4ef?style=for-the-badge&logo=react&logoColor=101112)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-bba4ef?style=for-the-badge&logo=springboot&logoColor=101112)
-![Hibernate](https://img.shields.io/badge/Hibernate-bba4ef?style=for-the-badge&logo=hibernate&logoColor=101112)
-![MySQL](https://img.shields.io/badge/MySQL-bba4ef?style=for-the-badge&logo=mysql&logoColor=101112)
+**B.Tech in Artificial Intelligence and Machine Learning** ? Mohan Babu University ? **9.35 CGPA**
 
-REST APIs · Microservices · WebSockets · J2EE · Object-oriented programming
-
-<details>
-<summary><b>AI tools & developer workspace</b></summary>
-
-| AI-assisted development | Development & collaboration |
-| :--- | :--- |
-| ChatGPT · Codex · OpenCode · Ollama | VS Code · Eclipse · Google Colab · Git · GitHub |
-
-</details>
-
-## Beyond the code
-
-<details>
-<summary><b>My academic foundation</b></summary>
-
-**Mohan Babu University — B.Tech, Artificial Intelligence & Machine Learning**  
-August 2022 – April 2026 · Tirupati, Andhra Pradesh · **9.35 CGPA**
-
-Coursework: Data Structures, Algorithm Analysis, DBMS, Artificial Intelligence, Deep Learning, and OOP through Java.
-
-</details>
-
-<details>
-<summary><b>What I enjoy building</b></summary>
-
-- Interfaces that make complex workflows easier to use.
-- Backend services that connect real-time experiences with persistent data.
-- AI experiments that bring multiple kinds of information together.
-
-</details>
-
----
-
-<div align="center">
-
-## Let's connect
-
-Have a project, an engineering question, or a research idea to discuss?
-
-**[LinkedIn](https://www.linkedin.com/in/dasari-sreenivasulu-804848253/)** · **[Email](mailto:sreenivasulu.dasari.911@gmail.com)** · **[GitHub](https://github.com/dasarisreenivas)**
-
-<sub>From the first click to the database.</sub>
-
-</div>
+[Open the interactive portfolio](https://dasarisreenivas.github.io/dasarisreenivas/) ? [Connect on LinkedIn](https://www.linkedin.com/in/dasari-sreenivasulu-804848253/)
