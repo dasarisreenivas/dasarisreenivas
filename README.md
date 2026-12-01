@@ -1,5 +1,11 @@
-
 <div align="center">
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile-hero-static.png" />
+  <img src="assets/profile-hero.gif" width="960" alt="Sreenivasulu Dasari — Building things that think. React interfaces, Java backends, and multimodal AI, with an animated network of orbiting nodes." />
+</picture>
+
+[View without animations](README-static.md)
 
 <sub>FULL-STACK DEVELOPMENT · AI & MACHINE LEARNING</sub>
 
@@ -28,6 +34,11 @@ I'm interested in the whole journey: the interface someone touches, the services
 🛠️ **Core focus:** Java, Spring Boot, React, MySQL, and Python
 
 ## Selected work
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/connected-systems-static.png" />
+  <img src="assets/connected-systems.gif" width="960" alt="Animated flow from React interfaces through Java and Spring services to MySQL data and Python AI." />
+</picture>
 
 <table>
 <tr>
@@ -108,6 +119,11 @@ An academic research project exploring linguistic, visual, and behavioral featur
 </table>
 
 ## My toolkit
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/toolkit-static.png" />
+  <img src="assets/toolkit.gif" width="960" alt="Scrolling toolkit: Java, React, Spring Boot, Python, MySQL, and Git." />
+</picture>
 
 **Languages & foundations**
 
