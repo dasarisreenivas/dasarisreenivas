@@ -35,12 +35,12 @@ def render(calendar, languages):
                 level = sum(n >= threshold for threshold in (1, 3, 6, 12))
                 day = start + timedelta(days=index)
                 label = f"{day:%a, %b %d, %Y} · {n} contribution{'s' if n != 1 else ''}"
-            cells.append(f'<img width="1.68%" src="assets/live/day{level}.png" title="{label}" alt="{label}">')
+            cells.append(f'<picture><img width="1.68%" src="assets/live/day{level}.png" title="{label}" alt="{label}"></picture>')
         # Shift each row toward the viewer, keeping equal total widths.
         def space(n):
             if n == 0:
                 return ''
-            return f'<img width="{1.46*n:.2f}%" src="assets/live/offset.png" alt="">'
+            return f'<picture><img width="{1.46*n:.2f}%" src="assets/live/offset.png" alt=""></picture>'
         rows.append(space(6-weekday) + ''.join(cells) + space(weekday))
     page = Path('README.md')
     before, after = page.read_text(encoding='utf8').split('<!-- daily-grid -->')
