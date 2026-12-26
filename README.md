@@ -1,97 +1,27 @@
-# Sreenivasulu Dasari
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/live/intro.png"><img width="960" src="assets/live/intro.gif" alt="Sreenivasulu Dasari I build real-time apps with React and Java and research how AI combines text, images and video."></picture>
 
-<picture>
-<source media="(prefers-reduced-motion: reduce)" srcset="assets/studio.png">
-<img width="960" src="assets/studio.gif" alt="Pixel portrait of Sreenivasulu coding at sunset beside a floating 3D cube.">
-</picture>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/studio.png"><img width="960" src="assets/live/studio.gif" alt=""></picture>
 
-I build real-time web apps with React and Java and research how AI can combine text, images, and video.
+<p align="center"><a href="https://dasarisreenivas.github.io/dasarisreenivas/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/live/contact0.png"><img width="32%" src="assets/live/contact0.gif" alt="Portfolio"></picture></a><a href="https://www.linkedin.com/in/dasari-sreenivasulu-804848253/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/live/contact1.png"><img width="32%" src="assets/live/contact1.gif" alt="LinkedIn"></picture></a><a href="mailto:sreenivasulu.dasari.911@gmail.com"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/live/contact2.png"><img width="32%" src="assets/live/contact2.gif" alt="Email"></picture></a></p>
 
-[Portfolio](https://dasarisreenivas.github.io/dasarisreenivas/) · [LinkedIn](https://www.linkedin.com/in/dasari-sreenivasulu-804848253/) · [Email](mailto:sreenivasulu.dasari.911@gmail.com) · [Static view](README-static.md)
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/delivery.png"><img width="960" src="assets/live/delivery.gif" alt=""></picture>
 
-## Featured projects
+<a href="https://github.com/dasarisreenivas/ZingBite"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/live/delivery-info.png"><img width="960" src="assets/live/delivery-info.gif" alt="PROJECT 01  /  Real-time food delivery ZingBite Track riders live and build group orders with friends. React · Spring Boot · MySQL · WebSockets"></picture></a>
 
-### [ZingBite](https://github.com/dasarisreenivas/ZingBite) — Real-time food delivery
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/campus.png"><img width="960" src="assets/live/campus.gif" alt=""></picture>
 
-<picture>
-<source media="(prefers-reduced-motion: reduce)" srcset="assets/delivery.png">
-<img width="960" src="assets/delivery.gif" alt="">
-</picture>
+<a href="https://github.com/dasarisreenivas/Campus-Bridge-Integrated-Academic-LMS-Coding-Skill-Development-Platform"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/live/campus-info.png"><img width="960" src="assets/live/campus-info.gif" alt="PROJECT 02  /  Collaborative learning Campus Bridge Study coursework, get AI coding hints and write code together in shared rooms. LMS · GPT and Gemini APIs · Live code rooms"></picture></a>
 
-Track riders live and build group orders with friends.
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/fusion.png"><img width="960" src="assets/live/fusion.gif" alt=""></picture>
 
-`React` · `Spring Boot` · `MySQL` · `WebSockets`
+<a href="https://github.com/dasarisreenivas/Depression-Detection-From-Facebook-Posts-Using-Emotions-and-Psychological-Cues"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/live/fusion-info.png"><img width="960" src="assets/live/fusion-info.gif" alt="PROJECT 03  /  Academic research Multimodal AI I studied how text, images and video can reveal patterns associated with depression. DeBERTa · VGG16 · SVM fusion Research only. No clinical diagnosis."></picture></a>
 
-<details>
-<summary><b>Open the engineering notes</b></summary>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/stack.png"><img width="960" src="assets/live/stack.gif" alt=""></picture>
 
-- **Live experiences:** WebSockets and Server-Sent Events support rider GPS updates and collaborative orders.
-- **Backend:** Java 17, Spring Boot microservices, Jakarta Servlets, Hibernate, and HikariCP.
-- **Security:** Custom CSRF validation and Argon2id hashing.
-- **Validation:** Python/pytest and Vitest, with PowerShell scripts for setup and orchestration.
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/live/skills.png"><img width="960" src="assets/live/skills.gif" alt="Toolkit FRONTEND React · HTML · CSS BACKEND AND DATA Java · Spring Boot · Hibernate · MySQL REST APIs · WebSockets AI AND TOOLS Python · Codex · Ollama · Git · Colab"></picture>
 
-</details>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/degree.png"><img width="960" src="assets/live/degree.gif" alt=""></picture>
 
-### [Campus Bridge](https://github.com/dasarisreenivas/Campus-Bridge-Integrated-Academic-LMS-Coding-Skill-Development-Platform) — Collaborative learning
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/live/about.png"><img width="960" src="assets/live/about.gif" alt="About me B.Tech in Artificial Intelligence and Machine Learning · Mohan Babu University 9.35 CGPA"></picture>
 
-<picture>
-<source media="(prefers-reduced-motion: reduce)" srcset="assets/campus.png">
-<img width="960" src="assets/campus.gif" alt="">
-</picture>
-
-Coursework, AI coding assistance, and shared code rooms in one platform.
-
-`LMS` · `GPT and Gemini APIs` · `Live code rooms`
-
-<details>
-<summary><b>Explore what connects the platform</b></summary>
-
-- **Academic essentials:** Lectures, attendance, assignments, and faculty interaction.
-- **AI assistance:** Coding hints, debugging support, code review, and job matching using GPT/Gemini APIs.
-- **Collaboration:** Live Group Code Rooms for peer coding.
-- **Role-based experiences:** Dashboards for students, faculty, and placement officers.
-
-</details>
-
-### [Multimodal AI](https://github.com/dasarisreenivas/Depression-Detection-From-Facebook-Posts-Using-Emotions-and-Psychological-Cues) — Research
-
-<picture>
-<source media="(prefers-reduced-motion: reduce)" srcset="assets/fusion.png">
-<img width="960" src="assets/fusion.gif" alt="">
-</picture>
-
-An academic project exploring how text, images, and video can be combined to study depressive patterns.
-
-`DeBERTa` · `VGG16` · `SVM fusion`
-
-<details>
-<summary><b>Look inside the research</b></summary>
-
-- **Approach:** DeBERTa and VGG16 with SVM-based late fusion.
-- **Datasets:** Reddit, FER-2013, and RAVDESS.
-- **Recognition:** Research paper accepted for publication in Springer conference proceedings at PCCDA, hosted virtually by Sejong University, South Korea.
-- **Scope:** Academic research, not a clinical diagnostic tool.
-
-</details>
-
-## Toolkit
-
-<picture>
-<source media="(prefers-reduced-motion: reduce)" srcset="assets/stack.png">
-<img width="960" src="assets/stack.gif" alt="">
-</picture>
-
-**Frontend** · React, HTML, CSS
-
-**Backend and data** · Java, Spring Boot, Hibernate, MySQL, REST APIs, WebSockets
-
-**AI and tools** · Python, Codex, Ollama, Git, Google Colab
-
-## About
-
-<picture>
-<source media="(prefers-reduced-motion: reduce)" srcset="assets/degree.png">
-<img width="960" src="assets/degree.gif" alt="">
-</picture>
-
-**B.Tech in Artificial Intelligence and Machine Learning** · Mohan Babu University · **9.35 CGPA**
+<a href="README-static.md"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/live/notes.png"><img width="960" src="assets/live/notes.gif" alt="Static view and engineering notes"></picture></a>
