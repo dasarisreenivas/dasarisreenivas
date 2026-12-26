@@ -10,6 +10,8 @@ I build real-time web apps with React and Java and research how AI can combine t
 
 ### [ZingBite](https://github.com/dasarisreenivas/ZingBite) — Real-time food delivery
 
+<img width="960" src="assets/delivery.png" alt="">
+
 Track riders live and build group orders with friends.
 
 `React` · `Spring Boot` · `MySQL` · `WebSockets`
@@ -25,6 +27,8 @@ Track riders live and build group orders with friends.
 </details>
 
 ### [Campus Bridge](https://github.com/dasarisreenivas/Campus-Bridge-Integrated-Academic-LMS-Coding-Skill-Development-Platform) — Collaborative learning
+
+<img width="960" src="assets/campus.png" alt="">
 
 Coursework, AI coding assistance, and shared code rooms in one platform.
 
@@ -42,6 +46,8 @@ Coursework, AI coding assistance, and shared code rooms in one platform.
 
 ### [Multimodal AI](https://github.com/dasarisreenivas/Depression-Detection-From-Facebook-Posts-Using-Emotions-and-Psychological-Cues) — Research
 
+<img width="960" src="assets/fusion.png" alt="">
+
 An academic project exploring how text, images, and video can be combined to study depressive patterns.
 
 `DeBERTa` · `VGG16` · `SVM fusion`
@@ -58,6 +64,8 @@ An academic project exploring how text, images, and video can be combined to stu
 
 ## Toolkit
 
+<img width="960" src="assets/stack.png" alt="">
+
 **Frontend** · React, HTML, CSS
 
 **Backend and data** · Java, Spring Boot, Hibernate, MySQL, REST APIs, WebSockets
@@ -65,5 +73,7 @@ An academic project exploring how text, images, and video can be combined to stu
 **AI and tools** · Python, Codex, Ollama, Git, Google Colab
 
 ## About
+
+<img width="960" src="assets/degree.png" alt="">
 
 **B.Tech in Artificial Intelligence and Machine Learning** · Mohan Babu University · **9.35 CGPA**

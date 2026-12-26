@@ -13,6 +13,11 @@ I build real-time web apps with React and Java and research how AI can combine t
 
 ### [ZingBite](https://github.com/dasarisreenivas/ZingBite) — Real-time food delivery
 
+<picture>
+<source media="(prefers-reduced-motion: reduce)" srcset="assets/delivery.png">
+<img width="960" src="assets/delivery.gif" alt="">
+</picture>
+
 Track riders live and build group orders with friends.
 
 `React` · `Spring Boot` · `MySQL` · `WebSockets`
@@ -28,6 +33,11 @@ Track riders live and build group orders with friends.
 </details>
 
 ### [Campus Bridge](https://github.com/dasarisreenivas/Campus-Bridge-Integrated-Academic-LMS-Coding-Skill-Development-Platform) — Collaborative learning
+
+<picture>
+<source media="(prefers-reduced-motion: reduce)" srcset="assets/campus.png">
+<img width="960" src="assets/campus.gif" alt="">
+</picture>
 
 Coursework, AI coding assistance, and shared code rooms in one platform.
 
@@ -45,6 +55,11 @@ Coursework, AI coding assistance, and shared code rooms in one platform.
 
 ### [Multimodal AI](https://github.com/dasarisreenivas/Depression-Detection-From-Facebook-Posts-Using-Emotions-and-Psychological-Cues) — Research
 
+<picture>
+<source media="(prefers-reduced-motion: reduce)" srcset="assets/fusion.png">
+<img width="960" src="assets/fusion.gif" alt="">
+</picture>
+
 An academic project exploring how text, images, and video can be combined to study depressive patterns.
 
 `DeBERTa` · `VGG16` · `SVM fusion`
@@ -61,6 +76,11 @@ An academic project exploring how text, images, and video can be combined to stu
 
 ## Toolkit
 
+<picture>
+<source media="(prefers-reduced-motion: reduce)" srcset="assets/stack.png">
+<img width="960" src="assets/stack.gif" alt="">
+</picture>
+
 **Frontend** · React, HTML, CSS
 
 **Backend and data** · Java, Spring Boot, Hibernate, MySQL, REST APIs, WebSockets
@@ -68,5 +88,10 @@ An academic project exploring how text, images, and video can be combined to stu
 **AI and tools** · Python, Codex, Ollama, Git, Google Colab
 
 ## About
+
+<picture>
+<source media="(prefers-reduced-motion: reduce)" srcset="assets/degree.png">
+<img width="960" src="assets/degree.gif" alt="">
+</picture>
 
 **B.Tech in Artificial Intelligence and Machine Learning** · Mohan Babu University · **9.35 CGPA**
