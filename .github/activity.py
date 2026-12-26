@@ -35,7 +35,7 @@ rows = [
 ]
 svg = ['<svg xmlns="http://www.w3.org/2000/svg" width="720" height="410" viewBox="0 0 720 410">',
        '<rect width="720" height="410" fill="#171522"/>',
-       '<style>text{font-family:monospace;fill:#fff8eb;font-size:18px}.n{fill:#d0ef8b;font-size:30px;font-weight:bold}.l{fill:#bba4ef;font-size:20px}@media(prefers-reduced-motion:reduce){.mask{display:none}}</style>']
+       '<style>text{font-family:monospace;fill:#fff8eb;font-size:11.7px}.n{fill:#d0ef8b;font-size:19.5px;font-weight:bold}.l{fill:#bba4ef;font-size:13px}@media(prefers-reduced-motion:reduce){.mask{display:none}}</style>']
 def typed(x,y,value,style,delay):
     width = int(len(str(value))*({'n':19,'l':13,'':11}[style]))+3
     svg.append(f'<text x="{x}" y="{y}" class="{style}">{value}</text>')
@@ -56,3 +56,13 @@ for j,(heading,metrics) in enumerate(rows):
 svg.append('</svg>')
 print(rows)
 Path('assets/live/activity.svg').write_text('\n'.join(svg))
+
+import collections
+import calendar_art
+
+languages = collections.Counter()
+for repo in repos:
+    if not repo['fork']:
+        languages.update(api('repos/' + repo['full_name'] + '/languages'))
+with urllib.request.urlopen(f'https://github.com/users/{user}/contributions', timeout=30) as response:
+    calendar_art.render(response.read().decode(), languages)
