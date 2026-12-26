@@ -10,29 +10,29 @@
 <text x="484" y="52" class="sub">Best in 365 days</text>
 <text x="484" y="78" class="head">7 days</text>
 <text x="24" y="119" class="head">Most used languages</text>
-<text x="370" y="117" class="sub">Public non-fork repositories Â· bytes</text>
+<text x="370" y="117" class="sub">Public non-fork repositories Ãƒâ€šÃ‚Â· bytes</text>
 <text x="24" y="150" class="">JavaScript</text>
 <text x="264" y="150" class="sub">37.8%</text>
 <rect x="24" y="158" width="300" height="6" fill="#39324f"/>
-<rect x="24" y="158" width="113.4" height="6" fill="#d0ef8b"><animate attributeName="width" values="0;113.4;113.4" keyTimes="0;.18;1" dur="10s" repeatCount="indefinite"/></rect>
+<rect x="24" y="158" width="113.4" height="6" fill="#d0ef8b"><animate attributeName="width" values="0;113.4;113.4" keyTimes="0;.18;1" dur="10s" fill="freeze"/></rect>
 <text x="369" y="150" class="">Java</text>
 <text x="609" y="150" class="sub">20.4%</text>
 <rect x="369" y="158" width="300" height="6" fill="#39324f"/>
-<rect x="369" y="158" width="61.2" height="6" fill="#bba4ef"><animate attributeName="width" values="0;61.2;61.2" keyTimes="0;.18;1" dur="10s" repeatCount="indefinite"/></rect>
+<rect x="369" y="158" width="61.2" height="6" fill="#bba4ef"><animate attributeName="width" values="0;61.2;61.2" keyTimes="0;.18;1" dur="10s" fill="freeze"/></rect>
 <text x="24" y="190" class="">TypeScript</text>
 <text x="264" y="190" class="sub">11.2%</text>
 <rect x="24" y="198" width="300" height="6" fill="#39324f"/>
-<rect x="24" y="198" width="33.7" height="6" fill="#7edac1"><animate attributeName="width" values="0;33.7;33.7" keyTimes="0;.18;1" dur="10s" repeatCount="indefinite"/></rect>
+<rect x="24" y="198" width="33.7" height="6" fill="#7edac1"><animate attributeName="width" values="0;33.7;33.7" keyTimes="0;.18;1" dur="10s" fill="freeze"/></rect>
 <text x="369" y="190" class="">EJS</text>
 <text x="609" y="190" class="sub">8.6%</text>
 <rect x="369" y="198" width="300" height="6" fill="#39324f"/>
-<rect x="369" y="198" width="25.7" height="6" fill="#ffac82"><animate attributeName="width" values="0;25.7;25.7" keyTimes="0;.18;1" dur="10s" repeatCount="indefinite"/></rect>
+<rect x="369" y="198" width="25.7" height="6" fill="#ffac82"><animate attributeName="width" values="0;25.7;25.7" keyTimes="0;.18;1" dur="10s" fill="freeze"/></rect>
 <text x="24" y="230" class="">CSS</text>
 <text x="264" y="230" class="sub">8.3%</text>
 <rect x="24" y="238" width="300" height="6" fill="#39324f"/>
-<rect x="24" y="238" width="25.0" height="6" fill="#94abff"><animate attributeName="width" values="0;25.0;25.0" keyTimes="0;.18;1" dur="10s" repeatCount="indefinite"/></rect>
+<rect x="24" y="238" width="25.0" height="6" fill="#94abff"><animate attributeName="width" values="0;25.0;25.0" keyTimes="0;.18;1" dur="10s" fill="freeze"/></rect>
 <text x="369" y="230" class="">Python</text>
 <text x="609" y="230" class="sub">7.9%</text>
 <rect x="369" y="238" width="300" height="6" fill="#39324f"/>
-<rect x="369" y="238" width="23.8" height="6" fill="#f2c5ed"><animate attributeName="width" values="0;23.8;23.8" keyTimes="0;.18;1" dur="10s" repeatCount="indefinite"/></rect>
-<rect class="wipe" x="720" width="720" height="270" fill="#171522"><animate attributeName="x" values="0;9;18;27;36;45;54;63;72;81;90;99;108;117;126;135;144;153;162;171;180;189;198;207;216;225;234;243;252;261;270;279;288;297;306;315;324;333;342;351;360;369;378;387;396;405;414;423;432;441;450;459;468;477;486;495;504;513;522;531;540;549;558;567;576;585;594;603;612;621;630;639;648;657;666;675;684;693;702;711;720;720" keyTimes="0.0;0.0025;0.005;0.0075;0.01;0.0125;0.015;0.0175;0.02;0.0225;0.025;0.0275;0.03;0.0325;0.035;0.0375;0.04;0.0425;0.045;0.0475;0.05;0.0525;0.055;0.0575;0.06;0.0625;0.065;0.0675;0.07;0.0725;0.075;0.0775;0.08;0.0825;0.085;0.0875;0.09;0.0925;0.095;0.0975;0.1;0.1025;0.105;0.1075;0.11;0.1125;0.115;0.1175;0.12;0.1225;0.125;0.1275;0.13;0.1325;0.135;0.1375;0.14;0.1425;0.145;0.1475;0.15;0.1525;0.155;0.1575;0.16;0.1625;0.165;0.1675;0.17;0.1725;0.175;0.1775;0.18;0.1825;0.185;0.1875;0.19;0.1925;0.195;0.1975;0.2;1" calcMode="discrete" dur="10s" repeatCount="indefinite"/></rect></svg>
+<rect x="369" y="238" width="23.8" height="6" fill="#f2c5ed"><animate attributeName="width" values="0;23.8;23.8" keyTimes="0;.18;1" dur="10s" fill="freeze"/></rect>
+<rect class="wipe" x="720" width="720" height="270" fill="#171522"><animate attributeName="x" values="0;9;18;27;36;45;54;63;72;81;90;99;108;117;126;135;144;153;162;171;180;189;198;207;216;225;234;243;252;261;270;279;288;297;306;315;324;333;342;351;360;369;378;387;396;405;414;423;432;441;450;459;468;477;486;495;504;513;522;531;540;549;558;567;576;585;594;603;612;621;630;639;648;657;666;675;684;693;702;711;720;720" keyTimes="0.0;0.0025;0.005;0.0075;0.01;0.0125;0.015;0.0175;0.02;0.0225;0.025;0.0275;0.03;0.0325;0.035;0.0375;0.04;0.0425;0.045;0.0475;0.05;0.0525;0.055;0.0575;0.06;0.0625;0.065;0.0675;0.07;0.0725;0.075;0.0775;0.08;0.0825;0.085;0.0875;0.09;0.0925;0.095;0.0975;0.1;0.1025;0.105;0.1075;0.11;0.1125;0.115;0.1175;0.12;0.1225;0.125;0.1275;0.13;0.1325;0.135;0.1375;0.14;0.1425;0.145;0.1475;0.15;0.1525;0.155;0.1575;0.16;0.1625;0.165;0.1675;0.17;0.1725;0.175;0.1775;0.18;0.1825;0.185;0.1875;0.19;0.1925;0.195;0.1975;0.2;1" calcMode="discrete" dur="10s" fill="freeze"/></rect></svg>

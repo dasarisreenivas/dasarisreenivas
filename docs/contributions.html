@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contribution calendar · Sreenivasulu Dasari</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#100f18;color:#fff8eb;font:15px/1.55 Consolas,monospace}
+main{max-width:1140px;margin:5vh auto;padding:0 4%}a,h1,strong{color:#d0ef8b}h1{font-size:clamp(22px,4vw,36px);margin:24px 0 0}
+p{color:#c5b8e7;margin:8px 0 18px}section{background:#171522;border:1px solid #493765}
+svg{display:block;width:100%;cursor:grab;touch-action:none}svg:active{cursor:grabbing}
+nav,footer{display:flex;align-items:center;flex-wrap:wrap;gap:10px;padding:14px}
+button{background:#302943;border:1px solid #705797;color:inherit;font:inherit;min-height:44px;padding:6px 13px;cursor:pointer}
+button:hover,button:focus-visible{border-color:#d0ef8b}footer{border-top:1px solid #493765;justify-content:space-between}
+#tip{position:fixed;background:#302943;color:white;pointer-events:none;border:1px solid #bba4ef;padding:8px 12px;font-size:13px}
+#stats{margin-left:auto;color:#d0ef8b}#legend{display:flex;gap:5px;align-items:center;font-size:12px}i{width:12px;height:12px}
+@media(max-width:600px){main{margin:16px auto}svg{height:265px}#stats{margin:0}button{font-size:13px}}
+</style>
+<main>
+<a href="https://github.com/dasarisreenivas">← Sreenivasulu Dasari</a>
+<h1>Contribution calendar</h1>
+<p>Drag to rotate. Hover or tap a block to inspect a day. Use the arrow keys to move by day or week.</p>
+<section>
+<nav><button id="left">↶ Rotate</button><button id="right">Rotate ↷</button><button id="reset">Reset</button><span id="stats"></span></nav>
+<svg id="chart" viewBox="0 0 1040 570" tabindex="0" role="group" aria-label="365 days of GitHub contributions" shape-rendering="crispEdges"></svg>
+<footer><output id="info"></output><div id="legend">Less <i style="background:#463963"></i><i style="background:#8372be"></i><i style="background:#bba4ef"></i><i style="background:#7edac1"></i><i style="background:#d0ef8b"></i> More</div></footer>
+</section>
+<p id="range"></p>
+<div id="tip" hidden></div>
+</main>
+<script src="contributions.js"></script>
+<script>
+const el=id=>document.getElementById(id),chart=el('chart'),tip=el('tip')
+const counts=calendar.counts,start=Date.parse(calendar.start),offset=new Date(start).getUTCDay()
+const day=i=>new Date(start+i*86400000).toLocaleDateString('en-US',{timeZone:'UTC',weekday:'short',month:'short',day:'numeric',year:'numeric'})
+const total=counts.reduce((a,b)=>a+b),peak=Math.max(...counts,1)
+el('stats').textContent=total+' contributions'
+el('range').textContent=day(0)+' — '+day(364)+' · One block per day. Height shows activity on a logarithmic scale.'
+let angle=.32, pitch=.43,selected=364,drag=null
+const palette=['#463963','#8372be','#bba4ef','#7edac1','#d0ef8b']
+function select(i,event){
+ chart.querySelector('[stroke]')?.removeAttribute('stroke')
+ selected=i
+ chart.querySelector('[data-i="'+i+'"]').setAttribute('stroke','#fff8eb')
+ let run=0
+ while(counts[i-run])run++
+ const description=day(i)+' · '+counts[i]+' contribution'+(counts[i]===1?'':'s')+' · '+run+'-day streak'
+ el('info').textContent=description
+ if(event && event.pointerType==='mouse'){
+  tip.textContent=description;tip.hidden=false
+  tip.style.left=Math.max(4,Math.min(event.clientX+12,innerWidth-tip.offsetWidth-6))+'px'
+  tip.style.top=Math.max(4,event.clientY-tip.offsetHeight-12)+'px'
+ }
+}
+function draw(){
+ const c=Math.cos(angle),s=Math.sin(angle)
+ const scale=Math.min(1,215/(pitch*(470*Math.abs(s)+90*Math.abs(c))))
+ const project=(u,v,z)=>[Math.round(520+scale*(c*u-s*v)),Math.round(330+scale*(pitch*(s*u+c*v)-z))]
+ const poly=(points,color)=>'<polygon points="'+points.join(' ')+'" fill="'+color+'"/>'
+ const bars=counts.map((n,i)=>{
+  const u=(Math.floor((i+offset)/7)-26)*17,v=((i+offset)%7-3)*24
+  const h=5+100*Math.log1p(n)/Math.log1p(peak)
+  const col=palette[[1,3,6,12].filter(t=>n>=t).length]
+  const shade=k=>'rgb('+col.slice(1).match(/../g).map(x=>Math.round(parseInt(x,16)*k)).join(',')+')'
+  const top=[[-7,-10],[7,-10],[7,10],[-7,10]].map(([x,y])=>project(u+x,v+y,h))
+  const side=j=>{const a=top[j],b=top[(j+1)%4],down=([x,y])=>[x,y+Math.round(scale*h)]
+   return poly([a,b,down(b),down(a)],shade(j%2?.46:.7))}
+  return {depth:s*u+c*v,markup:'<g data-i="'+i+'">'+side(s>=0?1:3)+side(c>=0?2:0)+poly(top,col)+'</g>'}
+ })
+ chart.innerHTML=bars.sort((a,b)=>a.depth-b.depth).map(b=>b.markup).join('')
+ select(selected)
+}
+chart.onpointerdown=e=>{
+ const bar=e.target.closest('g')
+ if(bar)select(+bar.dataset.i)
+ tip.hidden=true;drag=[e.clientX,e.clientY,angle,pitch];chart.setPointerCapture(e.pointerId)
+}
+chart.onpointermove=e=>{
+ if(drag){angle=drag[2]+(e.clientX-drag[0])*.009;pitch=Math.min(.94,Math.max(.18,drag[3]+(e.clientY-drag[1])*.004));draw();return}
+ const bar=e.target.closest('g')
+ if(bar)select(+bar.dataset.i,e);else tip.hidden=true
+}
+chart.onlostpointercapture=()=>drag=null
+chart.onpointerleave=()=>tip.hidden=true
+chart.onkeydown=e=>{
+ const delta={ArrowRight:1,ArrowLeft:-1,ArrowUp:-7,ArrowDown:7}[e.key]
+ if(delta){e.preventDefault();tip.hidden=true;select(Math.max(0,Math.min(364,selected+delta)))}
+}
+el('left').onclick=()=>{angle-=Math.PI/8;draw()}
+el('right').onclick=()=>{angle+=Math.PI/8;draw()}
+el('reset').onclick=()=>{angle=.32;pitch=.43;selected=364;draw()}
+draw()
+</script>
+</html>

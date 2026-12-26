@@ -15,7 +15,7 @@ jobs:
       - run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/live/activity.svg assets/live/calendar.gif assets/live/calendar.png assets/live/streak.svg
+          git add assets/live/activity.svg docs/contributions.js assets/live/calendar.png assets/live/streak.svg
           git diff --cached --quiet && exit 0
           git commit -m "Refresh public GitHub activity"
           git push

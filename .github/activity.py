@@ -42,7 +42,7 @@ def typed(x,y,value,style,delay):
     bg = "#302943" if x != 24 else "#171522"
     steps = len(str(value))
     values = ';'.join(str(x+int(width*i/steps)) for i in range(steps+1))
-    svg.append(f'<rect class="mask" x="{x+width}" y="{y-26}" width="{width}" height="32" fill="{bg}" clip-path="url(#c{x}-{y})"><animate attributeName="x" values="{values};{x+width}" keyTimes="'+';'.join(str(round(i*.25/steps,5)) for i in range(steps+1))+f';1" calcMode="discrete" dur="10s" begin="{delay}s" repeatCount="indefinite"/></rect>')
+    svg.append(f'<rect class="mask" x="{x+width}" y="{y-26}" width="{width}" height="32" fill="{bg}" clip-path="url(#c{x}-{y})"><animate attributeName="x" values="{values};{x+width}" keyTimes="'+';'.join(str(round(i*.25/steps,5)) for i in range(steps+1))+f';1" calcMode="discrete" dur="10s" begin="{delay}s" fill="freeze"/></rect>')
     svg.append(f'<clipPath id="c{x}-{y}"><rect x="{x}" y="{y-26}" width="{width}" height="32"/></clipPath>')
 typed(24,36,'GitHub activity','n',0)
 for j,(heading,metrics) in enumerate(rows):
