@@ -23,6 +23,26 @@ def render(calendar, languages):
     print(start,end,sum(values),current,longest)
     offset = (start.weekday()+1)%7
     grid = [divmod(i+offset,7)+(n,) for i,n in enumerate(values)]
+    # Adjacent images use percentage widths to keep all weeks on one line.
+    rows = []
+    for weekday in range(7):
+        cells = []
+        for week in range(53):
+            index = week*7 + weekday - offset
+            level, label = 5, ''
+            if 0 <= index < len(values):
+                n = values[index]
+                level = sum(n >= threshold for threshold in (1, 3, 6, 12))
+                day = start + timedelta(days=index)
+                label = f"{day:%a, %b %d, %Y} · {n} contribution{'s' if n != 1 else ''}"
+            cells.append(f'<img width="1.82%" src="assets/live/day{level}.png" title="{label}" alt="{label}">')
+        rows.append(''.join(cells))
+    page = Path('README.md')
+    before, after = page.read_text(encoding='utf8').split('<!-- daily-grid -->')
+    _, after = after.split('<!-- /daily-grid -->')
+    markup = '<p align="center">' + '<br>'.join(rows) + '</p>'
+    page.write_bytes((before + '<!-- daily-grid -->' + chr(10) + markup + chr(10) +
+                      '<!-- /daily-grid -->' + after).encode())
     data = dict(start=start.isoformat(), counts=values)
     Path('docs/contributions.js').write_text('const calendar = ' + json.dumps(data) + ';')
     angle = .32
@@ -55,7 +75,7 @@ def render(calendar, languages):
         text(24+230*i,52,key,'sub')
         text(24+230*i,78,str(n) if not i else f"{n} day"+('s' if n!=1 else ''),'head')
     text(24,119,'Most used languages','head')
-    text(370,117,'Public non-fork repositories Ãƒâ€šÃ‚Â· bytes','sub')
+    text(370,117,'Public non-fork repositories · bytes','sub')
     total = sum(languages.values())
     for i,(lang,n) in enumerate(collections.Counter(languages).most_common(6)):
         x,y = 24+345*(i%2),150+40*(i//2)
