@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="256" viewBox="0 0 720 256">
+<style>
+text{font-family:Consolas,monospace}
+.cover{fill:#171522}
+@keyframes type{from{transform:translateX(0)}to{transform:translateX(var(--end))}}
+@media(prefers-reduced-motion:reduce){.cover{display:none}}
+</style>
+<rect width="100%" height="100%" fill="#171522"/>
+<text x="22" y="31" fill="#fff8eb" font-size="14" textLength="461.2" lengthAdjust="spacingAndGlyphs">Track riders live and build group orders with friends.</text>
+<rect class="cover" x="22" y="17" width="720" height="20" style="animation: type 972ms steps(54) 0ms both;--end:463.2px"/>
+<text x="22" y="59" fill="#bba4ef" font-size="14" textLength="341.6" lengthAdjust="spacingAndGlyphs">React · Spring Boot · MySQL · WebSockets</text>
+<rect class="cover" x="22" y="45" width="720" height="20" style="animation: type 720ms steps(40) 972ms both;--end:343.6px"/>
+<text x="22" y="87" fill="#fff8eb" font-size="14" textLength="657.6" lengthAdjust="spacingAndGlyphs"><tspan fill="#d0ef8b">Live experiences:</tspan> WebSockets and Server-Sent Events support rider GPS updates</text>
+<rect class="cover" x="22" y="73" width="720" height="20" style="animation: type 1386ms steps(77) 1692ms both;--end:659.6px"/>
+<text x="22" y="108" fill="#fff8eb" font-size="14" textLength="213.5" lengthAdjust="spacingAndGlyphs">and collaborative orders.</text>
+<rect class="cover" x="22" y="94" width="720" height="20" style="animation: type 450ms steps(25) 3078ms both;--end:215.5px"/>
+<text x="22" y="136" fill="#fff8eb" font-size="14" textLength="657.6" lengthAdjust="spacingAndGlyphs"><tspan fill="#d0ef8b">Backend:</tspan> Java 17, Spring Boot microservices, Jakarta Servlets, Hibernate, and</text>
+<rect class="cover" x="22" y="122" width="720" height="20" style="animation: type 1386ms steps(77) 3528ms both;--end:659.6px"/>
+<text x="22" y="157" fill="#fff8eb" font-size="14" textLength="76.9" lengthAdjust="spacingAndGlyphs">HikariCP.</text>
+<rect class="cover" x="22" y="143" width="720" height="20" style="animation: type 162ms steps(9) 4914ms both;--end:78.9px"/>
+<text x="22" y="185" fill="#fff8eb" font-size="14" textLength="461.2" lengthAdjust="spacingAndGlyphs"><tspan fill="#d0ef8b">Security:</tspan> Custom CSRF validation and Argon2id hashing.</text>
+<rect class="cover" x="22" y="171" width="720" height="20" style="animation: type 972ms steps(54) 5076ms both;--end:463.2px"/>
+<text x="22" y="213" fill="#fff8eb" font-size="14" textLength="640.5" lengthAdjust="spacingAndGlyphs"><tspan fill="#d0ef8b">Validation:</tspan> Python/pytest and Vitest, with PowerShell scripts for setup and</text>
+<rect class="cover" x="22" y="199" width="720" height="20" style="animation: type 1350ms steps(75) 6048ms both;--end:642.5px"/>
+<text x="22" y="234" fill="#fff8eb" font-size="14" textLength="119.6" lengthAdjust="spacingAndGlyphs">orchestration.</text>
+<rect class="cover" x="22" y="220" width="720" height="20" style="animation: type 252ms steps(14) 7398ms both;--end:121.6px"/></svg>

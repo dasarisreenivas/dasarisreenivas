@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="256" viewBox="0 0 720 256">
+<style>
+text{font-family:Consolas,monospace}
+.cover{fill:#171522}
+@keyframes type{from{transform:translateX(0)}to{transform:translateX(var(--end))}}
+@media(prefers-reduced-motion:reduce){.cover{display:none}}
+</style>
+<rect width="100%" height="100%" fill="#171522"/>
+<text x="22" y="31" fill="#fff8eb" font-size="14" textLength="614.9" lengthAdjust="spacingAndGlyphs">Coursework, AI coding assistance, and shared code rooms in one platform.</text>
+<rect class="cover" x="22" y="17" width="720" height="20" style="animation: type 1296ms steps(72) 0ms both;--end:616.9px"/>
+<text x="22" y="59" fill="#bba4ef" font-size="14" textLength="367.2" lengthAdjust="spacingAndGlyphs">LMS · GPT and Gemini APIs · Live code rooms</text>
+<rect class="cover" x="22" y="45" width="720" height="20" style="animation: type 774ms steps(43) 1296ms both;--end:369.2px"/>
+<text x="22" y="87" fill="#fff8eb" font-size="14" textLength="572.2" lengthAdjust="spacingAndGlyphs"><tspan fill="#d0ef8b">Academic essentials:</tspan> Lectures, attendance, assignments, and faculty</text>
+<rect class="cover" x="22" y="73" width="720" height="20" style="animation: type 1206ms steps(67) 2070ms both;--end:574.2px"/>
+<text x="22" y="108" fill="#fff8eb" font-size="14" textLength="102.5" lengthAdjust="spacingAndGlyphs">interaction.</text>
+<rect class="cover" x="22" y="94" width="720" height="20" style="animation: type 216ms steps(12) 3276ms both;--end:104.5px"/>
+<text x="22" y="136" fill="#fff8eb" font-size="14" textLength="657.6" lengthAdjust="spacingAndGlyphs"><tspan fill="#d0ef8b">AI assistance:</tspan> Coding hints, debugging support, code review, and job matching</text>
+<rect class="cover" x="22" y="122" width="720" height="20" style="animation: type 1386ms steps(77) 3492ms both;--end:659.6px"/>
+<text x="22" y="157" fill="#fff8eb" font-size="14" textLength="187.9" lengthAdjust="spacingAndGlyphs">using GPT/Gemini APIs.</text>
+<rect class="cover" x="22" y="143" width="720" height="20" style="animation: type 396ms steps(22) 4878ms both;--end:189.9px"/>
+<text x="22" y="185" fill="#fff8eb" font-size="14" textLength="452.6" lengthAdjust="spacingAndGlyphs"><tspan fill="#d0ef8b">Collaboration:</tspan> Live Group Code Rooms for peer coding.</text>
+<rect class="cover" x="22" y="171" width="720" height="20" style="animation: type 954ms steps(53) 5274ms both;--end:454.6px"/>
+<text x="22" y="213" fill="#fff8eb" font-size="14" textLength="606.3" lengthAdjust="spacingAndGlyphs"><tspan fill="#d0ef8b">Role-based experiences:</tspan> Dashboards for students, faculty, and placement</text>
+<rect class="cover" x="22" y="199" width="720" height="20" style="animation: type 1278ms steps(71) 6228ms both;--end:608.3px"/>
+<text x="22" y="234" fill="#fff8eb" font-size="14" textLength="76.9" lengthAdjust="spacingAndGlyphs">officers.</text>
+<rect class="cover" x="22" y="220" width="720" height="20" style="animation: type 162ms steps(9) 7506ms both;--end:78.9px"/></svg>

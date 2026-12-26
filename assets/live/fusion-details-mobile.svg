@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="361" viewBox="0 0 360 361">
+<style>
+text{font-family:Consolas,monospace}
+.cover{fill:#171522}
+@keyframes type{from{transform:translateX(0)}to{transform:translateX(var(--end))}}
+@media(prefers-reduced-motion:reduce){.cover{display:none}}
+</style>
+<rect width="100%" height="100%" fill="#171522"/>
+<text x="14" y="31" fill="#fff8eb" font-size="14" textLength="281.8" lengthAdjust="spacingAndGlyphs">An academic project exploring how</text>
+<rect class="cover" x="14" y="17" width="360" height="20" style="animation: type 594ms steps(33) 0ms both;--end:283.8px"/>
+<text x="14" y="52" fill="#fff8eb" font-size="14" textLength="256.2" lengthAdjust="spacingAndGlyphs">text, images, and video can be</text>
+<rect class="cover" x="14" y="38" width="360" height="20" style="animation: type 540ms steps(30) 594ms both;--end:258.2px"/>
+<text x="14" y="73" fill="#fff8eb" font-size="14" textLength="324.5" lengthAdjust="spacingAndGlyphs">combined to study depressive patterns.</text>
+<rect class="cover" x="14" y="59" width="360" height="20" style="animation: type 684ms steps(38) 1134ms both;--end:326.5px"/>
+<text x="14" y="101" fill="#bba4ef" font-size="14" textLength="239.1" lengthAdjust="spacingAndGlyphs">DeBERTa · VGG16 · SVM fusion</text>
+<rect class="cover" x="14" y="87" width="360" height="20" style="animation: type 504ms steps(28) 1818ms both;--end:241.1px"/>
+<text x="14" y="129" fill="#fff8eb" font-size="14" textLength="273.3" lengthAdjust="spacingAndGlyphs"><tspan fill="#d0ef8b">Approach:</tspan> DeBERTa and VGG16 with</text>
+<rect class="cover" x="14" y="115" width="360" height="20" style="animation: type 576ms steps(32) 2322ms both;--end:275.3px"/>
+<text x="14" y="150" fill="#fff8eb" font-size="14" textLength="187.9" lengthAdjust="spacingAndGlyphs">SVM-based late fusion.</text>
+<rect class="cover" x="14" y="136" width="360" height="20" style="animation: type 396ms steps(22) 2898ms both;--end:189.9px"/>
+<text x="14" y="178" fill="#fff8eb" font-size="14" textLength="264.7" lengthAdjust="spacingAndGlyphs"><tspan fill="#d0ef8b">Datasets:</tspan> Reddit, FER-2013, and</text>
+<rect class="cover" x="14" y="164" width="360" height="20" style="animation: type 558ms steps(31) 3294ms both;--end:266.7px"/>
+<text x="14" y="199" fill="#fff8eb" font-size="14" textLength="68.3" lengthAdjust="spacingAndGlyphs">RAVDESS.</text>
+<rect class="cover" x="14" y="185" width="360" height="20" style="animation: type 144ms steps(8) 3852ms both;--end:70.3px"/>
+<text x="14" y="227" fill="#fff8eb" font-size="14" textLength="307.4" lengthAdjust="spacingAndGlyphs"><tspan fill="#d0ef8b">Recognition:</tspan> Research paper accepted</text>
+<rect class="cover" x="14" y="213" width="360" height="20" style="animation: type 648ms steps(36) 3996ms both;--end:309.4px"/>
+<text x="14" y="248" fill="#fff8eb" font-size="14" textLength="324.5" lengthAdjust="spacingAndGlyphs">for publication in Springer conference</text>
+<rect class="cover" x="14" y="234" width="360" height="20" style="animation: type 684ms steps(38) 4644ms both;--end:326.5px"/>
+<text x="14" y="269" fill="#fff8eb" font-size="14" textLength="324.5" lengthAdjust="spacingAndGlyphs">proceedings at PCCDA, hosted virtually</text>
+<rect class="cover" x="14" y="255" width="360" height="20" style="animation: type 684ms steps(38) 5328ms both;--end:326.5px"/>
+<text x="14" y="290" fill="#fff8eb" font-size="14" textLength="290.4" lengthAdjust="spacingAndGlyphs">by Sejong University, South Korea.</text>
+<rect class="cover" x="14" y="276" width="360" height="20" style="animation: type 612ms steps(34) 6012ms both;--end:292.4px"/>
+<text x="14" y="318" fill="#fff8eb" font-size="14" textLength="264.7" lengthAdjust="spacingAndGlyphs"><tspan fill="#d0ef8b">Scope:</tspan> Academic research, not a</text>
+<rect class="cover" x="14" y="304" width="360" height="20" style="animation: type 558ms steps(31) 6624ms both;--end:266.7px"/>
+<text x="14" y="339" fill="#fff8eb" font-size="14" textLength="213.5" lengthAdjust="spacingAndGlyphs">clinical diagnostic tool.</text>
+<rect class="cover" x="14" y="325" width="360" height="20" style="animation: type 450ms steps(25) 7182ms both;--end:215.5px"/></svg>

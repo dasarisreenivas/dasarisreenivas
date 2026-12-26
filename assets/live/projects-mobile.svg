@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="63" viewBox="0 0 360 63">
+<style>
+text{font-family:Consolas,monospace}
+.cover{fill:#171522}
+@keyframes type{from{transform:translateX(0)}to{transform:translateX(var(--end))}}
+@media(prefers-reduced-motion:reduce){.cover{display:none}}
+</style>
+<rect width="100%" height="100%" fill="#171522"/>
+<text x="14" y="41" fill="#d0ef8b" font-size="24" textLength="117.1" lengthAdjust="spacingAndGlyphs">Projects</text>
+<rect class="cover" x="14" y="17" width="360" height="30" style="animation: type 640ms steps(8) 0ms both;--end:119.1px"/></svg>

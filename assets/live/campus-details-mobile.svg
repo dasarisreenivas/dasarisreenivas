@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="382" viewBox="0 0 360 382">
+<style>
+text{font-family:Consolas,monospace}
+.cover{fill:#171522}
+@keyframes type{from{transform:translateX(0)}to{transform:translateX(var(--end))}}
+@media(prefers-reduced-motion:reduce){.cover{display:none}}
+</style>
+<rect width="100%" height="100%" fill="#171522"/>
+<text x="14" y="31" fill="#fff8eb" font-size="14" textLength="316.0" lengthAdjust="spacingAndGlyphs">Coursework, AI coding assistance, and</text>
+<rect class="cover" x="14" y="17" width="360" height="20" style="animation: type 666ms steps(37) 0ms both;--end:318.0px"/>
+<text x="14" y="52" fill="#fff8eb" font-size="14" textLength="290.4" lengthAdjust="spacingAndGlyphs">shared code rooms in one platform.</text>
+<rect class="cover" x="14" y="38" width="360" height="20" style="animation: type 612ms steps(34) 666ms both;--end:292.4px"/>
+<text x="14" y="80" fill="#bba4ef" font-size="14" textLength="316.0" lengthAdjust="spacingAndGlyphs">LMS · GPT and Gemini APIs · Live code</text>
+<rect class="cover" x="14" y="66" width="360" height="20" style="animation: type 666ms steps(37) 1278ms both;--end:318.0px"/>
+<text x="14" y="101" fill="#bba4ef" font-size="14" textLength="42.7" lengthAdjust="spacingAndGlyphs">rooms</text>
+<rect class="cover" x="14" y="87" width="360" height="20" style="animation: type 90ms steps(5) 1944ms both;--end:44.7px"/>
+<text x="14" y="129" fill="#fff8eb" font-size="14" textLength="256.2" lengthAdjust="spacingAndGlyphs"><tspan fill="#d0ef8b">Academic essentials:</tspan> Lectures,</text>
+<rect class="cover" x="14" y="115" width="360" height="20" style="animation: type 540ms steps(30) 2034ms both;--end:258.2px"/>
+<text x="14" y="150" fill="#fff8eb" font-size="14" textLength="307.4" lengthAdjust="spacingAndGlyphs">attendance, assignments, and faculty</text>
+<rect class="cover" x="14" y="136" width="360" height="20" style="animation: type 648ms steps(36) 2574ms both;--end:309.4px"/>
+<text x="14" y="171" fill="#fff8eb" font-size="14" textLength="102.5" lengthAdjust="spacingAndGlyphs">interaction.</text>
+<rect class="cover" x="14" y="157" width="360" height="20" style="animation: type 216ms steps(12) 3222ms both;--end:104.5px"/>
+<text x="14" y="199" fill="#fff8eb" font-size="14" textLength="324.5" lengthAdjust="spacingAndGlyphs"><tspan fill="#d0ef8b">AI assistance:</tspan> Coding hints, debugging</text>
+<rect class="cover" x="14" y="185" width="360" height="20" style="animation: type 684ms steps(38) 3438ms both;--end:326.5px"/>
+<text x="14" y="220" fill="#fff8eb" font-size="14" textLength="324.5" lengthAdjust="spacingAndGlyphs">support, code review, and job matching</text>
+<rect class="cover" x="14" y="206" width="360" height="20" style="animation: type 684ms steps(38) 4122ms both;--end:326.5px"/>
+<text x="14" y="241" fill="#fff8eb" font-size="14" textLength="187.9" lengthAdjust="spacingAndGlyphs">using GPT/Gemini APIs.</text>
+<rect class="cover" x="14" y="227" width="360" height="20" style="animation: type 396ms steps(22) 4806ms both;--end:189.9px"/>
+<text x="14" y="269" fill="#fff8eb" font-size="14" textLength="307.4" lengthAdjust="spacingAndGlyphs"><tspan fill="#d0ef8b">Collaboration:</tspan> Live Group Code Rooms</text>
+<rect class="cover" x="14" y="255" width="360" height="20" style="animation: type 648ms steps(36) 5202ms both;--end:309.4px"/>
+<text x="14" y="290" fill="#fff8eb" font-size="14" textLength="136.6" lengthAdjust="spacingAndGlyphs">for peer coding.</text>
+<rect class="cover" x="14" y="276" width="360" height="20" style="animation: type 288ms steps(16) 5850ms both;--end:138.6px"/>
+<text x="14" y="318" fill="#fff8eb" font-size="14" textLength="324.5" lengthAdjust="spacingAndGlyphs"><tspan fill="#d0ef8b">Role-based experiences:</tspan> Dashboards for</text>
+<rect class="cover" x="14" y="304" width="360" height="20" style="animation: type 684ms steps(38) 6138ms both;--end:326.5px"/>
+<text x="14" y="339" fill="#fff8eb" font-size="14" textLength="273.3" lengthAdjust="spacingAndGlyphs">students, faculty, and placement</text>
+<rect class="cover" x="14" y="325" width="360" height="20" style="animation: type 576ms steps(32) 6822ms both;--end:275.3px"/>
+<text x="14" y="360" fill="#fff8eb" font-size="14" textLength="76.9" lengthAdjust="spacingAndGlyphs">officers.</text>
+<rect class="cover" x="14" y="346" width="360" height="20" style="animation: type 162ms steps(9) 7398ms both;--end:78.9px"/></svg>

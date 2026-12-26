@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="382" viewBox="0 0 360 382">
+<style>
+text{font-family:Consolas,monospace}
+.cover{fill:#171522}
+@keyframes type{from{transform:translateX(0)}to{transform:translateX(var(--end))}}
+@media(prefers-reduced-motion:reduce){.cover{display:none}}
+</style>
+<rect width="100%" height="100%" fill="#171522"/>
+<text x="14" y="31" fill="#fff8eb" font-size="14" textLength="281.8" lengthAdjust="spacingAndGlyphs">Track riders live and build group</text>
+<rect class="cover" x="14" y="17" width="360" height="20" style="animation: type 594ms steps(33) 0ms both;--end:283.8px"/>
+<text x="14" y="52" fill="#fff8eb" font-size="14" textLength="170.8" lengthAdjust="spacingAndGlyphs">orders with friends.</text>
+<rect class="cover" x="14" y="38" width="360" height="20" style="animation: type 360ms steps(20) 594ms both;--end:172.8px"/>
+<text x="14" y="80" fill="#bba4ef" font-size="14" textLength="247.7" lengthAdjust="spacingAndGlyphs">React · Spring Boot · MySQL ·</text>
+<rect class="cover" x="14" y="66" width="360" height="20" style="animation: type 522ms steps(29) 954ms both;--end:249.7px"/>
+<text x="14" y="101" fill="#bba4ef" font-size="14" textLength="85.4" lengthAdjust="spacingAndGlyphs">WebSockets</text>
+<rect class="cover" x="14" y="87" width="360" height="20" style="animation: type 180ms steps(10) 1476ms both;--end:87.4px"/>
+<text x="14" y="129" fill="#fff8eb" font-size="14" textLength="273.3" lengthAdjust="spacingAndGlyphs"><tspan fill="#d0ef8b">Live experiences:</tspan> WebSockets and</text>
+<rect class="cover" x="14" y="115" width="360" height="20" style="animation: type 576ms steps(32) 1656ms both;--end:275.3px"/>
+<text x="14" y="150" fill="#fff8eb" font-size="14" textLength="307.4" lengthAdjust="spacingAndGlyphs">Server-Sent Events support rider GPS</text>
+<rect class="cover" x="14" y="136" width="360" height="20" style="animation: type 648ms steps(36) 2232ms both;--end:309.4px"/>
+<text x="14" y="171" fill="#fff8eb" font-size="14" textLength="281.8" lengthAdjust="spacingAndGlyphs">updates and collaborative orders.</text>
+<rect class="cover" x="14" y="157" width="360" height="20" style="animation: type 594ms steps(33) 2880ms both;--end:283.8px"/>
+<text x="14" y="199" fill="#fff8eb" font-size="14" textLength="247.7" lengthAdjust="spacingAndGlyphs"><tspan fill="#d0ef8b">Backend:</tspan> Java 17, Spring Boot</text>
+<rect class="cover" x="14" y="185" width="360" height="20" style="animation: type 522ms steps(29) 3474ms both;--end:249.7px"/>
+<text x="14" y="220" fill="#fff8eb" font-size="14" textLength="273.3" lengthAdjust="spacingAndGlyphs">microservices, Jakarta Servlets,</text>
+<rect class="cover" x="14" y="206" width="360" height="20" style="animation: type 576ms steps(32) 3996ms both;--end:275.3px"/>
+<text x="14" y="241" fill="#fff8eb" font-size="14" textLength="205.0" lengthAdjust="spacingAndGlyphs">Hibernate, and HikariCP.</text>
+<rect class="cover" x="14" y="227" width="360" height="20" style="animation: type 432ms steps(24) 4572ms both;--end:207.0px"/>
+<text x="14" y="269" fill="#fff8eb" font-size="14" textLength="307.4" lengthAdjust="spacingAndGlyphs"><tspan fill="#d0ef8b">Security:</tspan> Custom CSRF validation and</text>
+<rect class="cover" x="14" y="255" width="360" height="20" style="animation: type 648ms steps(36) 5004ms both;--end:309.4px"/>
+<text x="14" y="290" fill="#fff8eb" font-size="14" textLength="145.2" lengthAdjust="spacingAndGlyphs">Argon2id hashing.</text>
+<rect class="cover" x="14" y="276" width="360" height="20" style="animation: type 306ms steps(17) 5652ms both;--end:147.2px"/>
+<text x="14" y="318" fill="#fff8eb" font-size="14" textLength="316.0" lengthAdjust="spacingAndGlyphs"><tspan fill="#d0ef8b">Validation:</tspan> Python/pytest and Vitest,</text>
+<rect class="cover" x="14" y="304" width="360" height="20" style="animation: type 666ms steps(37) 5958ms both;--end:318.0px"/>
+<text x="14" y="339" fill="#fff8eb" font-size="14" textLength="316.0" lengthAdjust="spacingAndGlyphs">with PowerShell scripts for setup and</text>
+<rect class="cover" x="14" y="325" width="360" height="20" style="animation: type 666ms steps(37) 6624ms both;--end:318.0px"/>
+<text x="14" y="360" fill="#fff8eb" font-size="14" textLength="119.6" lengthAdjust="spacingAndGlyphs">orchestration.</text>
+<rect class="cover" x="14" y="346" width="360" height="20" style="animation: type 252ms steps(14) 7290ms both;--end:121.6px"/></svg>

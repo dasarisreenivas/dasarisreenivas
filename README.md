@@ -12,25 +12,15 @@
 
 <picture><img width="960" src="assets/live/activity.svg" alt="Public GitHub activity including repositories, stars, followers, commits, pull requests, issues, pushes and reviews"></picture>
 
+<picture><source media="(max-width: 600px)" srcset="assets/live/projects-mobile.svg"><img width="960" src="assets/live/projects.svg" alt="Projects"></picture>
+
 <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/delivery.png"><img width="960" src="assets/live/delivery.gif" alt=""></picture>
 
 <a href="https://github.com/dasarisreenivas/ZingBite"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/live/delivery-info.png"><img width="960" src="assets/live/delivery-info.gif" alt="PROJECT 01  /  Real-time food delivery ZingBite Track riders live and place group orders."></picture></a>
 
 <a href="https://github.com/dasarisreenivas/ZingBite"><img width="200" src="assets/live/delivery-logos.png" alt="React, Spring Boot, MySQL and WebSockets" title="React, Spring Boot, MySQL and WebSockets"></a>
 
-<details>
-<summary><b>ZingBite project details</b></summary>
-
-Track riders live and build group orders with friends.
-
-`React` · `Spring Boot` · `MySQL` · `WebSockets`
-
-- **Live experiences:** WebSockets and Server-Sent Events support rider GPS updates and collaborative orders.
-- **Backend:** Java 17, Spring Boot microservices, Jakarta Servlets, Hibernate, and HikariCP.
-- **Security:** Custom CSRF validation and Argon2id hashing.
-- **Validation:** Python/pytest and Vitest, with PowerShell scripts for setup and orchestration.
-
-</details>
+<picture><source media="(max-width: 600px)" srcset="assets/live/delivery-details-mobile.svg"><img width="960" src="assets/live/delivery-details.svg" alt="Track riders live and build group orders with friends. React · Spring Boot · MySQL · WebSockets Live experiences: WebSockets and Server-Sent Events support rider GPS updates and collaborative orders. Backend: Java 17, Spring Boot microservices, Jakarta Servlets, Hibernate, and HikariCP. Security: Custom CSRF validation and Argon2id hashing. Validation: Python/pytest and Vitest, with PowerShell scripts for setup and orchestration."></picture>
 
 <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/campus.png"><img width="960" src="assets/live/campus.gif" alt=""></picture>
 
@@ -38,37 +28,13 @@ Track riders live and build group orders with friends.
 
 <a href="https://github.com/dasarisreenivas/Campus-Bridge-Integrated-Academic-LMS-Coding-Skill-Development-Platform"><img width="150" src="assets/live/campus-logos.png" alt="GPT and Gemini APIs, live coding rooms" title="GPT and Gemini APIs, live coding rooms"></a>
 
-<details>
-<summary><b>Campus Bridge project details</b></summary>
-
-Coursework, AI coding assistance, and shared code rooms in one platform.
-
-`LMS` · `GPT and Gemini APIs` · `Live code rooms`
-
-- **Academic essentials:** Lectures, attendance, assignments, and faculty interaction.
-- **AI assistance:** Coding hints, debugging support, code review, and job matching using GPT/Gemini APIs.
-- **Collaboration:** Live Group Code Rooms for peer coding.
-- **Role-based experiences:** Dashboards for students, faculty, and placement officers.
-
-</details>
+<picture><source media="(max-width: 600px)" srcset="assets/live/campus-details-mobile.svg"><img width="960" src="assets/live/campus-details.svg" alt="Coursework, AI coding assistance, and shared code rooms in one platform. LMS · GPT and Gemini APIs · Live code rooms Academic essentials: Lectures, attendance, assignments, and faculty interaction. AI assistance: Coding hints, debugging support, code review, and job matching using GPT/Gemini APIs. Collaboration: Live Group Code Rooms for peer coding. Role-based experiences: Dashboards for students, faculty, and placement officers."></picture>
 
 <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/fusion.png"><img width="960" src="assets/live/fusion.gif" alt=""></picture>
 
 <a href="https://github.com/dasarisreenivas/Depression-Detection-From-Facebook-Posts-Using-Emotions-and-Psychological-Cues"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/live/fusion-info.png"><img width="960" src="assets/live/fusion-info.gif" alt="PROJECT 03  /  Academic research Multimodal AI I studied patterns associated with depression in text, images and video. Research only. DeBERTa · VGG16 · SVM fusion"></picture></a>
 
-<details>
-<summary><b>Multimodal AI project details</b></summary>
-
-An academic project exploring how text, images, and video can be combined to study depressive patterns.
-
-`DeBERTa` · `VGG16` · `SVM fusion`
-
-- **Approach:** DeBERTa and VGG16 with SVM-based late fusion.
-- **Datasets:** Reddit, FER-2013, and RAVDESS.
-- **Recognition:** Research paper accepted for publication in Springer conference proceedings at PCCDA, hosted virtually by Sejong University, South Korea.
-- **Scope:** Academic research, not a clinical diagnostic tool.
-
-</details>
+<picture><source media="(max-width: 600px)" srcset="assets/live/fusion-details-mobile.svg"><img width="960" src="assets/live/fusion-details.svg" alt="An academic project exploring how text, images, and video can be combined to study depressive patterns. DeBERTa · VGG16 · SVM fusion Approach: DeBERTa and VGG16 with SVM-based late fusion. Datasets: Reddit, FER-2013, and RAVDESS. Recognition: Research paper accepted for publication in Springer conference proceedings at PCCDA, hosted virtually by Sejong University, South Korea. Scope: Academic research, not a clinical diagnostic tool."></picture>
 
 <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/stack.png"><img width="960" src="assets/live/stack.gif" alt=""></picture>
 
@@ -91,7 +57,7 @@ I build real-time web apps with React and Java and research how AI can combine t
 
 [Portfolio](https://dasarisreenivas.github.io/dasarisreenivas/) · [LinkedIn](https://www.linkedin.com/in/dasari-sreenivasulu-804848253/) · [Email](mailto:sreenivasulu.dasari.911@gmail.com)
 
-## Featured projects
+## Projects
 
 ### ZingBite — Real-time food delivery
 

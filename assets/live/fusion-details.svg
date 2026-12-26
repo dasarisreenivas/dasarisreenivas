@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="235" viewBox="0 0 720 235">
+<style>
+text{font-family:Consolas,monospace}
+.cover{fill:#171522}
+@keyframes type{from{transform:translateX(0)}to{transform:translateX(var(--end))}}
+@media(prefers-reduced-motion:reduce){.cover{display:none}}
+</style>
+<rect width="100%" height="100%" fill="#171522"/>
+<text x="22" y="31" fill="#fff8eb" font-size="14" textLength="649.0" lengthAdjust="spacingAndGlyphs">An academic project exploring how text, images, and video can be combined to</text>
+<rect class="cover" x="22" y="17" width="720" height="20" style="animation: type 1368ms steps(76) 0ms both;--end:651.0px"/>
+<text x="22" y="52" fill="#fff8eb" font-size="14" textLength="222.0" lengthAdjust="spacingAndGlyphs">study depressive patterns.</text>
+<rect class="cover" x="22" y="38" width="720" height="20" style="animation: type 468ms steps(26) 1368ms both;--end:224.0px"/>
+<text x="22" y="80" fill="#bba4ef" font-size="14" textLength="239.1" lengthAdjust="spacingAndGlyphs">DeBERTa · VGG16 · SVM fusion</text>
+<rect class="cover" x="22" y="66" width="720" height="20" style="animation: type 504ms steps(28) 1836ms both;--end:241.1px"/>
+<text x="22" y="108" fill="#fff8eb" font-size="14" textLength="469.7" lengthAdjust="spacingAndGlyphs"><tspan fill="#d0ef8b">Approach:</tspan> DeBERTa and VGG16 with SVM-based late fusion.</text>
+<rect class="cover" x="22" y="94" width="720" height="20" style="animation: type 990ms steps(55) 2340ms both;--end:471.7px"/>
+<text x="22" y="136" fill="#fff8eb" font-size="14" textLength="341.6" lengthAdjust="spacingAndGlyphs"><tspan fill="#d0ef8b">Datasets:</tspan> Reddit, FER-2013, and RAVDESS.</text>
+<rect class="cover" x="22" y="122" width="720" height="20" style="animation: type 720ms steps(40) 3330ms both;--end:343.6px"/>
+<text x="22" y="164" fill="#fff8eb" font-size="14" textLength="640.5" lengthAdjust="spacingAndGlyphs"><tspan fill="#d0ef8b">Recognition:</tspan> Research paper accepted for publication in Springer conference</text>
+<rect class="cover" x="22" y="150" width="720" height="20" style="animation: type 1350ms steps(75) 4050ms both;--end:642.5px"/>
+<text x="22" y="185" fill="#fff8eb" font-size="14" textLength="623.4" lengthAdjust="spacingAndGlyphs">proceedings at PCCDA, hosted virtually by Sejong University, South Korea.</text>
+<rect class="cover" x="22" y="171" width="720" height="20" style="animation: type 1314ms steps(73) 5400ms both;--end:625.4px"/>
+<text x="22" y="213" fill="#fff8eb" font-size="14" textLength="486.8" lengthAdjust="spacingAndGlyphs"><tspan fill="#d0ef8b">Scope:</tspan> Academic research, not a clinical diagnostic tool.</text>
+<rect class="cover" x="22" y="199" width="720" height="20" style="animation: type 1026ms steps(57) 6714ms both;--end:488.8px"/></svg>
