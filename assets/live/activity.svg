@@ -35,7 +35,7 @@
 <text x="552" y="149" class="">Following</text>
 <rect class="mask" x="654" y="123" width="102" height="32" fill="#302943" clip-path="url(#c552-149)"><animate attributeName="x" values="552;563;574;586;597;608;620;631;642;654;654" keyTimes="0.0;0.02778;0.05556;0.08333;0.11111;0.13889;0.16667;0.19444;0.22222;0.25;1" calcMode="discrete" dur="10s" begin="0s" fill="freeze"/></rect>
 <clipPath id="c552-149"><rect x="552" y="123" width="102" height="32"/></clipPath>
-<text x="24" y="195" class="l">Public search  /  2026-12-02 to 2026-12-31</text>
+<text x="24" y="195" class="l">Public search  /  2026-12-03 to 2027-01-01</text>
 <rect class="mask" x="573" y="169" width="549" height="32" fill="#171522" clip-path="url(#c24-195)"><animate attributeName="x" values="24;37;50;63;76;89;102;115;128;141;154;167;180;193;207;220;233;246;259;272;285;298;311;324;337;350;363;376;390;403;416;429;442;455;468;481;494;507;520;533;546;559;573;573" keyTimes="0.0;0.00595;0.0119;0.01786;0.02381;0.02976;0.03571;0.04167;0.04762;0.05357;0.05952;0.06548;0.07143;0.07738;0.08333;0.08929;0.09524;0.10119;0.10714;0.1131;0.11905;0.125;0.13095;0.1369;0.14286;0.14881;0.15476;0.16071;0.16667;0.17262;0.17857;0.18452;0.19048;0.19643;0.20238;0.20833;0.21429;0.22024;0.22619;0.23214;0.2381;0.24405;0.25;1" calcMode="discrete" dur="10s" begin="0s" fill="freeze"/></rect>
 <clipPath id="c24-195"><rect x="24" y="169" width="549" height="32"/></clipPath>
 <rect x="24" y="207" width="156" height="68" rx="6" fill="#302943"/>
@@ -66,11 +66,11 @@
 <text x="552" y="264" class="">Issues opened</text>
 <rect class="mask" x="698" y="238" width="146" height="32" fill="#302943" clip-path="url(#c552-264)"><animate attributeName="x" values="552;563;574;585;596;608;619;630;641;653;664;675;686;698;698" keyTimes="0.0;0.01923;0.03846;0.05769;0.07692;0.09615;0.11538;0.13462;0.15385;0.17308;0.19231;0.21154;0.23077;0.25;1" calcMode="discrete" dur="10s" begin="0s" fill="freeze"/></rect>
 <clipPath id="c552-264"><rect x="552" y="238" width="146" height="32"/></clipPath>
-<text x="24" y="310" class="l">Latest 35 public events  /  as of 2026-12-31</text>
+<text x="24" y="310" class="l">Latest 35 public events  /  as of 2027-01-01</text>
 <rect class="mask" x="599" y="284" width="575" height="32" fill="#171522" clip-path="url(#c24-310)"><animate attributeName="x" values="24;37;50;63;76;89;102;115;128;141;154;167;180;193;206;220;233;246;259;272;285;298;311;324;337;350;363;376;389;402;416;429;442;455;468;481;494;507;520;533;546;559;572;585;599;599" keyTimes="0.0;0.00568;0.01136;0.01705;0.02273;0.02841;0.03409;0.03977;0.04545;0.05114;0.05682;0.0625;0.06818;0.07386;0.07955;0.08523;0.09091;0.09659;0.10227;0.10795;0.11364;0.11932;0.125;0.13068;0.13636;0.14205;0.14773;0.15341;0.15909;0.16477;0.17045;0.17614;0.18182;0.1875;0.19318;0.19886;0.20455;0.21023;0.21591;0.22159;0.22727;0.23295;0.23864;0.24432;0.25;1" calcMode="discrete" dur="10s" begin="0s" fill="freeze"/></rect>
 <clipPath id="c24-310"><rect x="24" y="284" width="575" height="32"/></clipPath>
 <rect x="24" y="322" width="156" height="68" rx="6" fill="#302943"/>
-<text x="33" y="352" class="n">26</text>
+<text x="33" y="352" class="n">27</text>
 <rect class="mask" x="74" y="326" width="41" height="32" fill="#302943" clip-path="url(#c33-352)"><animate attributeName="x" values="33;53;74;74" keyTimes="0.0;0.125;0.25;1" calcMode="discrete" dur="10s" begin="0s" fill="freeze"/></rect>
 <clipPath id="c33-352"><rect x="33" y="326" width="41" height="32"/></clipPath>
 <text x="33" y="379" class="">Pushes</text>
